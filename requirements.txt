@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+psycopg2-binary
+yfinance
+feedparser
+vaderSentiment
+apscheduler
+python-dotenv
+sentence-transformers
+scikit-learn
+numpy
